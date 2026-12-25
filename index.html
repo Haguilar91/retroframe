@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetroFrame: a calm home screen for gaming handhelds</title>
+<meta name="description" content="RetroFrame is a minimalist Android home launcher for gaming handhelds, made for controller and touch. Free download for Android 11 or newer.">
+<meta name="theme-color" content="#0B1216">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RetroFrame: a calm home screen for gaming handhelds">
+<meta property="og:description" content="RetroFrame is a minimalist Android home launcher for gaming handhelds, made for controller and touch. Free download for Android 11 or newer.">
+<meta property="og:url" content="https://haguilar91.github.io/retroframe/">
+<meta property="og:image" content="https://haguilar91.github.io/retroframe/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <nav class="top wrap" aria-label="Main">
+    <a class="brand" href="./"><svg class="mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="76 76 360 360"><path fill="currentColor" fill-rule="evenodd" d="M181 112Q181 84 209 84L303 84Q331 84 331 112L331 165Q331 181 347 181L400 181Q428 181 428 209L428 303Q428 331 400 331L347 331Q331 331 331 347L331 400Q331 428 303 428L209 428Q181 428 181 400L181 347Q181 331 165 331L112 331Q84 331 84 303L84 209Q84 181 112 181L165 181Q181 181 181 165ZM221 206H291Q306 206 306 221V291Q306 306 291 306H221Q206 306 206 291V221Q206 206 221 206Z"/></svg><span>RetroFrame</span></a>
+    <ul>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+  <div class="hero-body wrap">
+    <div class="hero-copy">
+      <h1>Your games on a calm home screen</h1>
+      <p class="lead">A minimalist Android home launcher for gaming handhelds, designed for the Retroid Pocket 5 and made for controller and touch.</p>
+      <div class="get">
+        <a class="button" href="https://github.com/Haguilar91/retroframe/releases/latest/download/RetroFrame.apk">Download APK</a>
+        <p>Version 0.18.0 · Android 11 or newer · free</p>
+      </div>
+      <p><a href="https://github.com/Haguilar91/retroframe/releases">All versions</a></p>
+    </div>
+    <div class="device"><img class="shot" src="assets/shots/home.jpg" width="1600" height="900" alt="RetroFrame home screen: a carousel of game platforms over a mountain wallpaper" loading="eager" decoding="async"></div>
+  </div>
+</header>
+
+<main id="main">
+<section class="games wrap" aria-labelledby="games-h">
+  <div class="split-head">
+    <h2 id="games-h">Pick a platform, pick a game</h2>
+    <div>
+      <p>Platforms sit in a carousel. Covers and game info are downloaded for you, and search, collections, recent games and play time are built in.</p>
+      <p>Choose an emulator for a whole platform or for a single game. Setup guides walk you through each one. RetroFrame includes no games, BIOS files or emulators, so you install your own. The games and albums in these pictures are made up.</p>
+    </div>
+  </div>
+  <figure>
+    <img class="shot" src="assets/shots/games.jpg" width="1600" height="900" alt="Game grid showing box art, with the selected game highlighted" loading="lazy" decoding="async">
+  </figure>
+</section>
+
+<section class="music wrap" aria-labelledby="music-h">
+  <div class="panel music-intro">
+    <h2 id="music-h">Music that keeps playing</h2>
+    <p>Play from the device or from your own Navidrome server, and leave it on while you play a game.</p>
+  </div>
+  <img class="shot music-main" src="assets/shots/music.jpg" width="1600" height="900" alt="Music tab showing a grid of albums" loading="lazy" decoding="async">
+  <figure class="player">
+    <img class="shot" src="assets/shots/player.jpg" width="1600" height="900" alt="Now playing screen with cover art, track position and audio format" loading="lazy" decoding="async">
+  </figure>
+  <figure class="visual">
+    <img class="shot" src="assets/shots/visual.jpg" width="1600" height="900" alt="Full screen music visualization" loading="lazy" decoding="async">
+    <figcaption>Visualizations in the style of Winamp and MilkDrop.</figcaption>
+  </figure>
+  <dl class="facts">
+    <div><dt>Formats</dt><dd>FLAC, WAV, MP3, AAC, OGG, Opus and more</dd></div>
+    <div><dt>On screen</dt><dd>Format, bit depth, sample rate and bitrate</dd></div>
+    <div><dt>Sound</dt><dd>Equalizer with presets</dd></div>
+    <div><dt>Direct USB DAC (experimental)</dt><dd>Sends the music straight to a USB DAC, without Android converting it. Off until you turn it on.</dd></div>
+  </dl>
+</section>
+
+<section class="tv" aria-labelledby="tv-h">
+  <div class="wrap tv-in">
+    <img class="shot" src="assets/shots/quick.jpg" width="1600" height="900" alt="Quick menu with sound output, volume, brightness and open apps" loading="lazy" decoding="async">
+    <div class="panel">
+      <h2 id="tv-h">Docked to the TV</h2>
+      <p>Press <kbd class="key wide">Select</kbd> for the quick menu: sound output, volume, brightness and your open apps, all from the controller.</p>
+    </div>
+  </div>
+</section>
+
+<section class="house wrap" aria-labelledby="house-h">
+  <div>
+    <h2 id="house-h">Keep the storage in order</h2>
+    <ul class="rows">
+      <li><strong>Storage panel</strong> shows free space on the device and SD card.</li>
+      <li><strong>Disk usage</strong> shows which folders take the room.</li>
+      <li><strong>Clean up</strong> finds leftover files and asks before removing them.</li>
+      <li><strong>File manager</strong> copies, moves and renames with the controller.</li>
+    </ul>
+  </div>
+  <img class="shot" src="assets/shots/storage.jpg" width="1600" height="900" alt="Storage panel with free space bars and tools" loading="lazy" decoding="async">
+</section>
+
+<section class="yours wrap" aria-labelledby="yours-h">
+  <img class="shot" src="assets/shots/wallpaper.jpg" width="1600" height="900" alt="Wallpaper picker showing several landscape photos" loading="lazy" decoding="async">
+  <div class="yours-copy">
+    <h2 id="yours-h">Make it yours</h2>
+    <p>Change the wallpaper and the theme, and set the buttons to the Retro or Xbox layout.</p>
+  </div>
+</section>
+
+<section class="install wrap" id="install" aria-labelledby="install-h">
+  <div class="panel">
+    <h2 id="install-h">Install</h2>
+    <ol>
+      <li><a href="https://github.com/Haguilar91/retroframe/releases/latest/download/RetroFrame.apk">Download the APK</a> on your handheld.</li>
+      <li>Open it. When Android asks, allow installs from that browser or file app.</li>
+      <li>Press Home and choose RetroFrame.</li>
+      <li>Add your ROM folders.</li>
+    </ol>
+    <p><strong>Updating:</strong> install the new APK over the old one. Nothing is lost.</p>
+    <p class="note">RetroFrame is not on Google Play, so Android warns you about unknown apps when you install it.</p>
+    <p class="sha">SHA-256 <code id="sha">df5ab1fd523d46647bc5109083020b6160902293ee6673bffd81344761e6e086</code></p>
+  </div>
+</section>
+
+<section class="faq wrap" id="faq" aria-labelledby="faq-h">
+  <h2 id="faq-h">Questions</h2>
+  <div>
+    <details>
+      <summary>Does it include games?</summary>
+      <p>No. There are no games, BIOS files or emulators in RetroFrame. It launches your games in emulators you install.</p>
+    </details>
+    <details>
+      <summary>Which devices does it work on?</summary>
+      <p>It is built and tested on the Retroid Pocket 5. Other handhelds with Android 11 or newer should work, but they are untested.</p>
+    </details>
+    <details>
+      <summary>What permissions does it ask for, and why?</summary>
+      <ul>
+        <li><strong>All files access:</strong> to find your ROMs and songs, and for the file manager and clean up.</li>
+        <li><strong>Usage access (optional):</strong> for the Apps page and the app switcher.</li>
+        <li><strong>Internet:</strong> for covers and your music server.</li>
+        <li><strong>Notifications:</strong> for the music controls.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>Does it collect data?</summary>
+      <p>No. There are no accounts and no analytics. It downloads covers and game info from the libretro project's servers, and connects to your own music server if you add one.</p>
+    </details>
+    <details>
+      <summary>How do I go back to my old launcher?</summary>
+      <p>Open Android settings, find the default Home app and pick your old launcher.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><a href="credits.html">Credits and licences</a></p>
+  <p>RetroFrame is not affiliated with Retroid, Nintendo, Sony, Sega, or any emulator project.</p>
+</footer>
+</body>
+</html>
