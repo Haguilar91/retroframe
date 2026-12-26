@@ -173,3 +173,7 @@ footer { border-top: 1px solid var(--edge); padding-block: 2rem 2.5rem; color: v
 .support { display: grid; grid-template-columns: 1fr minmax(0, 480px); gap: 32px 64px; align-items: start; }
 .support iframe { display: block; width: 100%; border: 0; border-radius: 20px; padding: 4px; background: #f9f9f9; color-scheme: light; }
 @media (max-width: 820px) { .support { grid-template-columns: minmax(0, 1fr); } }
+.support h3 { margin-top: 3rem; font-weight: 600; font-size: 1.25rem; }
+.discord { width: 1.5rem; height: 1.5rem; vertical-align: middle; }
+.join { margin-top: .75rem; }
+.join .discord { margin-right: .65rem; }
