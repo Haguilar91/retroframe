@@ -73,7 +73,9 @@ section strong { color: var(--ink); }
 /* Sections */
 main section { margin-bottom: clamp(5rem, 11vw, 9rem); }
 section[id] { scroll-margin-top: 1.5rem; }
-.games { padding-top: clamp(2rem, 6vw, 5rem); }
+.film { padding-top: clamp(2rem, 6vw, 5rem); text-align: center; }
+.film video { display: block; width: min(100%, 66rem); height: auto; aspect-ratio: 16 / 9; margin-inline: auto; }
+.film p { max-width: 40rem; margin: 1rem auto 0; font-size: .92rem; }
 .split-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1rem 4rem; margin-bottom: 2.25rem; }
 
 .hints { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.5rem; width: fit-content; max-width: 100%; margin: 1rem auto 0; padding: .7rem 1.4rem; border-radius: 1.8rem; font-size: .9rem; }
