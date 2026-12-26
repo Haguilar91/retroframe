@@ -96,6 +96,10 @@ dt { font-weight: 600; }
 .tv-in .shot { grid-area: 1 / 3 / 2 / -1; }
 .tv-in .panel { grid-area: 1 / 1 / 2 / 6; margin-bottom: -2.5rem; background: rgba(16, 24, 29, .84); }
 
+.film { text-align: center; padding-top: clamp(2.5rem, 6vw, 5rem); }
+.film video { display: block; height: auto; aspect-ratio: 16 / 9; }
+.film p { max-width: 38rem; margin: 1.25rem auto 0; }
+
 .house { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem 4rem; align-items: center; }
 .rows { list-style: none; }
 .rows li { padding-block: .9rem; border-top: 1px solid var(--edge); }
@@ -151,6 +155,9 @@ footer { border-top: 1px solid var(--edge); padding-block: 2rem 2.5rem; color: v
 }
 @media (max-width: 36rem) {
   body { font-size: 1rem; }
+  .top { gap: .5rem; flex-wrap: wrap; }
+  .top ul { gap: 0; }
+  .top ul a { padding-inline: .5rem; }
   .facts { grid-template-columns: minmax(0, 1fr); }
   .hints { justify-content: flex-start; width: 100%; border-radius: 1.1rem; gap: .6rem 1.1rem; padding: .8rem 1rem; }
   .button { width: 100%; text-align: center; }
